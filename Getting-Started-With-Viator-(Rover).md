@@ -14,7 +14,7 @@ In this particular codebase, we use the following libraries/tools/technologies
 
 ## **What is Docker?**
 
-Docker allows us to create “virtual machines” called **containers** without actually running a proper virtual machine. To create a **container**, we use a **docker image**. This [[StackOverflow](https://stackoverflow.com/questions/28089344/docker-what-is-it-and-what-is-the-purpose)] post explains it quite well.
+Docker allows us to create “virtual machines” called **containers** without actually running a proper virtual machine. To create a **container**, we use a **docker image**. This [StackOverflow](https://stackoverflow.com/questions/28089344/docker-what-is-it-and-what-is-the-purpose) post explains it quite well.
 
 ## **What is ROS?**
 
@@ -36,7 +36,7 @@ As you work on your code in a **feature branch**, you will “save” changes re
 
 Github is a website that allows us to have a Git repository that lives on the cloud. This makes sharing remote repositories very easy.
 
-If you have no clue what commands to use for Git, go [[here](https://learngitbranching.js.org/?locale=en_US)](https://learngitbranching.js.org/?locale=en_US) to learn! Just a couple of lessons are enough to understand how it works.
+If you have no clue what commands to use for Git, go [here](https://learngitbranching.js.org/?locale=en_US) to learn! Just a couple of lessons are enough to understand how it works.
 
 ## **Documentation**
 
@@ -44,6 +44,6 @@ All of the documentation for this codebase is stored inside this `docs` folder. 
 
 ## **What Should I do Now?**
 
-Checkout the [[Code Overview](https://www.notion.so/Code-Overview-1491fd41ff5b80c49d99f3d5e54565ce?pvs=21)] to understand how the codebase is structured. Also take a look at the [[Formatting](https://www.notion.so/Formatting-1491fd41ff5b809ea1c9d407574cd936?pvs=21)] document to make sure that your code is readable and well maintained.
+Checkout the [Code Overview](https://www.notion.so/Code-Overview-1491fd41ff5b80c49d99f3d5e54565ce?pvs=21) to understand how the codebase is structured. Also take a look at the [Formatting](https://www.notion.so/Formatting-1491fd41ff5b809ea1c9d407574cd936?pvs=21) document to make sure that your code is readable and well maintained.
 
-After reading this document, you should follow the instructions for [[Installing on Windows](https://www.notion.so/Installing-on-Windows-1491fd41ff5b80e5a49af83c187ad4bf?pvs=21)](https://www.notion.so/Installing-on-Windows-1491fd41ff5b80e5a49af83c187ad4bf?pvs=21), [[Installing on Mac](https://www.notion.so/Installing-on-Mac-1491fd41ff5b80ada756dc62690b49f6?pvs=21)](https://www.notion.so/Installing-on-Mac-1491fd41ff5b80ada756dc62690b49f6?pvs=21), or [[Installing on Linux](https://www.notion.so/Installing-on-Linux-1491fd41ff5b800bb176c3192684ac3c?pvs=21)](https://www.notion.so/Installing-on-Linux-1491fd41ff5b800bb176c3192684ac3c?pvs=21)
+After reading this document, you should follow the instructions for [Installing on Windows](https://www.notion.so/Installing-on-Windows-1491fd41ff5b80e5a49af83c187ad4bf?pvs=21), [Installing on Mac](https://www.notion.so/Installing-on-Mac-1491fd41ff5b80ada756dc62690b49f6?pvs=21), or [Installing on Linux](https://www.notion.so/Installing-on-Linux-1491fd41ff5b800bb176c3192684ac3c?pvs=21)
