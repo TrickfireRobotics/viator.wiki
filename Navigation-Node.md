@@ -14,13 +14,13 @@ The navigation node keeps track of our navigation status and plans a path to the
 /fix (NavSatFix): The current GPS coordinate the rover is at.
 
 ## Navigation Node Publishers
-/navigation_status (string):
+* /navigation_status (string):
 “No anchor provided, navigation stopped”
 “No waypoint provided, navigation stopped”
 “Successfully reached waypoint”
 “En Route to waypoint”
 
-/path (nav_msgs.msg: Path)
+* /path (nav_msgs.msg: Path)
 A list of Tuples[float,float]. This is a list of waypoints made relative to the “map” frame to be used by a local path planning node.
 
 
