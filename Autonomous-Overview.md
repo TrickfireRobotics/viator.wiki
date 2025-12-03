@@ -12,7 +12,7 @@ The navigation node keeps track of our navigation status and plans a path to the
 The sensor processing node processes information from general sensors such as the stereo depth data from the zed 2i camera.
 In the future this will handle the lidar and secondary imu.
 
-[Documentation Page](https://github.com/TrickfireRobotics/urc-2023/wiki/Sensor-Processing-Node)
+[Sensor processing Documentation](https://github.com/TrickfireRobotics/urc-2023/wiki/Sensor-Processing-Node)
 
 ***
 ## GPS anchor node
