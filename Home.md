@@ -32,11 +32,11 @@ Below are all the relevant documentation for the Viator codebase.
 
 - Installation
     
-    [[Installing on Windows](https://www.notion.so/Installing-on-Windows-1491fd41ff5b80e5a49af83c187ad4bf?pvs=21)]
+    [[Installing on Windows](https://github.com/TrickfireRobotics/urc-2023/wiki/Installing-on-Windows)]
     
-    [[Installing on Linux](https://www.notion.so/Installing-on-Linux-1491fd41ff5b800bb176c3192684ac3c?pvs=21)]
+    [[Installing on Linux](https://github.com/TrickfireRobotics/urc-2023/wiki/Installing-on-Linux)]
     
-    [[Installing on Mac](https://www.notion.so/Installing-on-Mac-1491fd41ff5b80ada756dc62690b49f6?pvs=21)]
+    [[Installing on Mac](https://github.com/TrickfireRobotics/urc-2023/wiki/Installing-on-Mac)]
     
 
 [[Code Overview](https://www.notion.so/Code-Overview-1491fd41ff5b80c49d99f3d5e54565ce?pvs=21)]
