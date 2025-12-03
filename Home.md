@@ -14,13 +14,13 @@ This particularly applies to any standards, like formatting, Git standards, or t
 
 # General Software
 
-[[Git Standards](https://www.notion.so/Git-Standards-14a1fd41ff5b8038b71df5fb3699bbb8?pvs=21)]
+[[Git Standards](https://github.com/TrickfireRobotics/urc-2023/wiki/Git-Standards)]
 
-[[Introduction to CAN](https://www.notion.so/Introduction-to-CAN-14c1fd41ff5b80aeb0bdcbbf7760f03d?pvs=21)]
+[[Introduction to CAN](https://github.com/TrickfireRobotics/urc-2023/wiki/Introduction-to-CAN)]
 
-[[About the Rover Computer (Orin)](https://www.notion.so/About-the-Rover-Computer-Orin-14c1fd41ff5b808fa5adc7b04b15b229?pvs=21)]
+[[About the Rover Computer (Orin)](https://github.com/TrickfireRobotics/urc-2023/wiki/About-the-Rover-Computer-(Orin))]
 
-[[Docker: Managing Images & Containers](https://www.notion.so/Docker-Managing-Images-Containers-1951fd41ff5b80c9877cdb4955d94dc8?pvs=21)]
+[[Docker: Managing Images & Containers](https://github.com/TrickfireRobotics/urc-2023/wiki/Docker:-Managing-Images-&-Containers)]
 
 # Viator (Rover) Codebase
 
@@ -28,7 +28,7 @@ Below are all the relevant documentation for the Viator codebase.
 
 ## Introduction
 
-[[Getting Started With Viator (Rover)](https://www.notion.so/Getting-Started-With-Viator-Rover-1491fd41ff5b801485e0f6ad57e0a0aa?pvs=21)]
+[[Getting Started With Viator (Rover)](https://github.com/TrickfireRobotics/urc-2023/wiki/Getting-Started-With-Viator-(Rover))]
 
 - Installation
     
