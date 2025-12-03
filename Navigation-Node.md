@@ -1,4 +1,4 @@
-11/20/2025 \n
+# 11/20/2025
 Jon Gibbs
 Purpose
 This document details the role of the Navigation Node, the Navigation Node subscribers, the Navigation Node subscribers, and the details of the Navigation Node Implementation in order to let other Trickfire members make design decisions that work nicely with this node.
