@@ -8,7 +8,7 @@ https://github.com/TrickfireRobotics/motherboard
 
 # Contribution Notice
 
-As your friendly neighborhood software lead, if you notice anything weird, broken, or impractical (really anything you don’t like), on any software page, feel free to tell someone. The best way is to leave a comment on the page (shortcut: ctrl+shift+M). However, you can also contact me (@Kyler Li) or message the software channel.
+As your friendly neighborhood software lead, if you notice anything weird, broken, or impractical (really anything you don’t like), on any software page, feel free to tell someone. The best way is to message in the #general-software channel on Discord.
 
 This particularly applies to any standards, like formatting, Git standards, or the like. 
 
