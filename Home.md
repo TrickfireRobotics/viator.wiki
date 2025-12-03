@@ -39,11 +39,11 @@ Below are all the relevant documentation for the Viator codebase.
     [[Installing on Mac](https://github.com/TrickfireRobotics/urc-2023/wiki/Installing-on-Mac)]
     
 
-[[Code Overview](https://www.notion.so/Code-Overview-1491fd41ff5b80c49d99f3d5e54565ce?pvs=21)]
+[[Code Overview](https://github.com/TrickfireRobotics/urc-2023/wiki/Code-Overview)]
 
-[[Formatting](https://www.notion.so/Formatting-1491fd41ff5b809ea1c9d407574cd936?pvs=21)]
+[[Formatting](https://github.com/TrickfireRobotics/urc-2023/wiki/Formatting)]
 
-[[Creating a New Node](https://www.notion.so/Creating-a-New-Node-14a1fd41ff5b8066a141c459dd64898c?pvs=21)]
+[[Creating a New Node](https://github.com/TrickfireRobotics/urc-2023/wiki/Creating-a-New-Node)]
 
 ## Library Reference
 
