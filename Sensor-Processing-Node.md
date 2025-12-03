@@ -40,9 +40,11 @@ Possible services or actions to add:
 `min_range`
 
 Used to determine the minimum distance a point can be otherwise it is filtered.
+
 `max_range`
 
 Used to determine the maximum distance a point can be otherwise it is filtered.
+
 `camera_frame_id`
 
 The reference frame for the output cloud.
