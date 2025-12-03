@@ -3,6 +3,7 @@
 ***
 ## Navigation node
 
+The navigation node keeps track of our navigation status and plans a path to the goal location if one has not been planned. 
 ***
 ## Sensor processing node
 
