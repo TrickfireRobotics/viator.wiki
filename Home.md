@@ -51,13 +51,11 @@ Below are all the relevant documentation for the Viator codebase.
 
 # Mission Control Codebase
 
-For information about mission control, please refer to the [[Mission Control Wiki](https://www.notion.so/Mission-Control-Wiki-1481fd41ff5b80ceac25c2663b18c81e?pvs=21)] 
+For information about mission control, please refer to the [[Mission Control Wiki](https://github.com/TrickfireRobotics/mission-control/wiki)] 
 
 # Motherboard Codebase
 
-For information about the motherboard’s codebase, please refer to the [[Motherboard Wiki](https://www.notion.so/Motherboard-Wiki-14c1fd41ff5b80fbba06d765d38ed7bc?pvs=21)] 
-
-[[Viator ROS Documentation](https://www.notion.so/Viator-ROS-Documentation-2941fd41ff5b80ad8f59dab601af1a69?pvs=21)]
+For information about the motherboard’s codebase, please refer to the [[Motherboard Wiki](https://github.com/TrickfireRobotics/motherboard/wiki)] 
 
 # Autonomous Documentation
 
