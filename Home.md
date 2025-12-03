@@ -58,3 +58,7 @@ For information about mission control, please refer to the [[Mission Control Wik
 For information about the motherboard’s codebase, please refer to the [[Motherboard Wiki](https://www.notion.so/Motherboard-Wiki-14c1fd41ff5b80fbba06d765d38ed7bc?pvs=21)] 
 
 [[Viator ROS Documentation](https://www.notion.so/Viator-ROS-Documentation-2941fd41ff5b80ad8f59dab601af1a69?pvs=21)]
+
+# Autonomous Documentation
+
+[Node Overview](https://github.com/TrickfireRobotics/urc-2023/wiki/Autonomous-Overview)
