@@ -4,6 +4,8 @@
 ## Navigation node
 
 The navigation node keeps track of our navigation status and plans a path to the goal location if one has not been planned. 
+
+[Documentation Page](https://docs.google.com/document/d/1VRLia4ESYK8IEgdf-TghdqtE4RPoPuo7oofFhdLPoLQ/edit?usp=sharing)
 ***
 ## Sensor processing node
 
