@@ -7,16 +7,11 @@ This document details the role of the Navigation Node, the Navigation Node subsc
 The navigation node keeps track of our navigation status and plans a path to the goal location if one has not been planned. 
 
 ## Navigation Node Subscribers
-* /projected_map (OccupancyGrid)
-*    A one-dimensional array representing a two-dimensional map of the environment with obstacles mapped out.
-* /anchor_position (Float64MultiArray)
-*    The GPS coordinate the rover starts at, used to gain a point of reference for navigation
-* /goal_latlon (NavSatFix)
-*.   The GPS coordinate the rover must navigate to
-* /odometry/filtered (Odometry)
-*.   The record of how far the rover has moved. The rover starts at 0,0, and is updated via this message.
-/fix (NavSatFix)
-The current GPS coordinate the rover is at.
+* /projected_map (OccupancyGrid): A one-dimensional array representing a two-dimensional map of the environment with obstacles mapped out.
+* /anchor_position (Float64MultiArray): The GPS coordinate the rover starts at, used to gain a point of reference for navigation
+* /goal_latlon (NavSatFix): The GPS coordinate the rover must navigate to
+* /odometry/filtered (Odometry): The record of how far the rover has moved. The rover starts at 0,0, and is updated via this message.
+/fix (NavSatFix): The current GPS coordinate the rover is at.
 
 ## Navigation Node Publishers
 /navigation_status (string):
