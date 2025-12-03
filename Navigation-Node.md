@@ -1,14 +1,14 @@
-# 11/20/2025
-## Jon Gibbs
-### Purpose
+### 11/20/2025
+### Jon Gibbs
+## Purpose
 This document details the role of the Navigation Node, the Navigation Node subscribers, the Navigation Node subscribers, and the details of the Navigation Node Implementation in order to let other Trickfire members make design decisions that work nicely with this node.
 
-Navigation Node Role
+##nNavigation Node Role
 The navigation node keeps track of our navigation status and plans a path to the goal location if one has not been planned. 
 
-Navigation Node Subscribers
-/projected_map (OccupancyGrid)
-A one-dimensional array representing a two-dimensional map of the environment with obstacles mapped out.
+##Navigation Node Subscribers
+> /projected_map (OccupancyGrid)
+>>A one-dimensional array representing a two-dimensional map of the environment with obstacles mapped out.
 /anchor_position (Float64MultiArray)
 The GPS coordinate the rover starts at, used to gain a point of reference for navigation
 /goal_latlon (NavSatFix)
