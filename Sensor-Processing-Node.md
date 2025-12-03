@@ -1,3 +1,23 @@
+### Node Characteristics 
+
+Execution model: Event-driven; spins continuously
+
+Triggering: Runs only when a new PointCloud2 message arrives
+
+Callback frequency: Processes every 20th incoming cloud (frame skip)
+
+Primary workload: CPU-heavy point cloud extraction + filtering
+
+Expected output rate: ~1 Hz
+
+Latency characteristics:
+
+Most of the compute cost occurs in extract_all_points()
+
+Filtering and repacking into PointCloud2 is lightweight
+
+
+
 ### File path
 
 /src/autonomous_nav/autonomous_nav/sensor_processing_node.py
@@ -56,3 +76,17 @@ The sensor_processing_node processes raw ZED point clouds and outputs a clean, f
 After extraction, the node removes invalid data such as NaN/Inf values and applies a configurable depth filter (min_range < z < max_range). This eliminates noise near the camera and distant low-confidence points. The remaining valid points are repacked into a new, compact PointCloud2 message containing only XYZ fields (no color) and published to /filtered_point_cloud. The resulting cloud is significantly smaller, unorganized (height = 1), and optimized for downstream mapping tools such as octomap_server.
 
 This filtering pipeline reduces compute load, ensures input cleanliness, and provides a consistent perception layer for the autonomous navigation stack.
+
+### Dependencies
+
+Python Modules: 
+
+math, struct, sys, numpy, 
+
+Ros2 packages:
+
+rclpy, sensor_msgs.msg.PointCloud2, sensor_msgs.msg.PointField, std_msgs.msg.Header, 
+
+External Dependencies:
+
+zed_wrapper, TF2
