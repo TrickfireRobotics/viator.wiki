@@ -25,3 +25,7 @@ In the future this will handle the lidar and secondary imu.
 
 ***
 ## Stuck detection node
+
+The stuck detection node determines if, and qualifies why, the rover is stuck (i.e. immobile). Currently, it does this through drivetrain data.
+
+[Documentation](https://github.com/TrickfireRobotics/urc-2023/wiki/Stuck-Detection-Node-Documentation)
