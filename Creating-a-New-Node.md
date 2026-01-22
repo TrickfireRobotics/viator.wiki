@@ -2,7 +2,7 @@ This will help you create a new node package, set up any dependencies, and get y
 
 ## Creating a Package
 
-1. Make sure you are inside your Docker container. See [[Getting Started With Viator (Rover)](https://www.notion.so/Getting-Started-With-Viator-Rover-1491fd41ff5b801485e0f6ad57e0a0aa?pvs=21)](https://www.notion.so/Getting-Started-With-Viator-Rover-1491fd41ff5b801485e0f6ad57e0a0aa?pvs=21) if you do not know how
+1. Make sure you are inside your Docker container. See [Getting Started With Viator (Rover)](https://github.com/TrickfireRobotics/urc-2023/wiki/Getting-Started-With-Viator-(Rover)) if you do not know how
 2. Change your directory to `/src`
 First determine what directory you are currently in using `pwd` (print working directory).
     
