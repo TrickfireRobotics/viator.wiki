@@ -32,7 +32,7 @@ Run the following command `ros2 pkg create --build-type ament_python <package_na
 
 ## Writing a Basic Node to Say "Hello World"
 
-1. You will need to import the ROS Python library, create a class representing your node, create an entry point, and write code to “gracefully-ish” shutdown the node when we press `ctrl-c`. Make sure to read the [[Formatting](https://www.notion.so/Formatting-1491fd41ff5b809ea1c9d407574cd936?pvs=21)](https://www.notion.so/Formatting-1491fd41ff5b809ea1c9d407574cd936?pvs=21) document to make sure you are writing good readable code.
+1. You will need to import the ROS Python library, create a class representing your node, create an entry point, and write code to “gracefully-ish” shutdown the node when we press `ctrl-c`. Make sure to read the [Formatting](https://github.com/TrickfireRobotics/urc-2023/wiki/Formatting) document to make sure you are writing good readable code.
     
     An important detail to remember is the name of your node:
     
